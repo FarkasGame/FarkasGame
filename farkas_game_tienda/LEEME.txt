@@ -1,0 +1,23 @@
+FARKAS GAME - TIENDA PARA NETLIFY
+
+ARCHIVOS:
+- index.html: estructura de la tienda
+- styles.css: diseño negro y rojo adaptable a celular y PC
+- products.js: lista editable de juegos
+- app.js: filtros, búsqueda y enlaces de WhatsApp
+
+ANTES DE PUBLICAR:
+1. Abrí app.js y reemplazá 549XXXXXXXXXX por tu número de WhatsApp completo,
+   solo números. Ejemplo de formato argentino: 549 + código de área + número.
+2. Abrí products.js y cambiá nombres y precios de ejemplo por tu catálogo real.
+3. Si todavía no querés mostrar precios, dejá "Consultar precio".
+
+PUBLICAR EN NETLIFY:
+1. Entrá a https://app.netlify.com/drop
+2. Arrastrá la carpeta farkas_game_tienda completa (o un ZIP descomprimido).
+3. Netlify publicará la web y te dará una dirección terminada en netlify.app.
+4. Para actualizarla, volvé a arrastrar la carpeta con los cambios.
+
+NOTA:
+Esta es una vidriera/catálogo con pedidos por WhatsApp. No cobra tarjetas ni procesa pagos
+en línea. Para eso se debe integrar una pasarela de pago aparte.
