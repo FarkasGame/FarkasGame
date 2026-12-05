@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="FARKAS GAME - Juegos digitales para PlayStation 4 y PlayStation 5.">
+  <title>FARKAS GAME | Tienda gamer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">🎮 Juegos digitales para PS4 y PS5 · Atención por WhatsApp</div>
+  <header class="header">
+    <a class="brand" href="#"><span>FARKAS</span><b>GAME</b></a>
+    <nav>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#ofertas">Ofertas</a>
+      <a href="#como-comprar">Cómo comprar</a>
+    </nav>
+    <a class="whatsapp small" id="headerWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">TU TIENDA GAMER</p>
+        <h1>ENCONTRÁ TU<br><span>PRÓXIMO JUEGO.</span></h1>
+        <p class="intro">Juegos digitales para PlayStation 4 y PlayStation 5. Consultá disponibilidad y elegí tu próxima aventura.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#catalogo">Ver catálogo</a>
+          <a class="button outline" id="heroWhatsApp" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        </div>
+        <div class="trust"><span>✓ Atención personalizada</span><span>✓ Consultá antes de comprar</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="glow"></div>
+        <div class="controller">🎮</div>
+        <div class="art-label">PLAY<br><strong>YOUR WAY</strong></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><strong>PS4 + PS5</strong><span>Catálogo separado</span></div>
+      <div><strong>Atención directa</strong><span>Te asesoramos antes de comprar</span></div>
+      <div><strong>Medios de pago</strong><span>Consultá las opciones disponibles</span></div>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="section-heading">
+        <div><p class="eyebrow">ELEGÍ TU JUEGO</p><h2>Catálogo <span>FARKAS</span></h2></div>
+        <input id="search" class="search" type="search" placeholder="Buscar un juego..." aria-label="Buscar un juego">
+      </div>
+      <div class="filters" role="group" aria-label="Filtrar catálogo">
+        <button class="filter active" data-filter="Todos">Todos</button>
+        <button class="filter" data-filter="PS4">PlayStation 4</button>
+        <button class="filter" data-filter="PS5">PlayStation 5</button>
+      </div>
+      <div id="products" class="products"></div>
+      <p class="catalog-note">Los precios y la disponibilidad pueden cambiar. Consultá antes de realizar el pago.</p>
+    </section>
+
+    <section class="offer" id="ofertas">
+      <div><p class="eyebrow">NO TE PIERDAS LAS NOVEDADES</p><h2>OFERTAS Y<br><span>LANZAMIENTOS</span></h2><p>Escribinos y consultá las promociones disponibles.</p></div>
+      <a class="button primary" id="offersWhatsApp" href="#" target="_blank" rel="noopener">Consultar ofertas ↗</a>
+    </section>
+
+    <section class="section how" id="como-comprar">
+      <p class="eyebrow">SENCILLO Y DIRECTO</p><h2>¿Cómo comprar?</h2>
+      <div class="steps">
+        <article><b>01</b><h3>Elegí tu juego</h3><p>Buscá el título y la plataforma que querés.</p></article>
+        <article><b>02</b><h3>Consultanos</h3><p>Te confirmamos precio, disponibilidad y modalidad.</p></article>
+        <article><b>03</b><h3>Coordiná tu compra</h3><p>Te indicamos los pasos para completar el pedido.</p></article>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <h2>¿BUSCÁS UN JUEGO?</h2><p>Mandanos un mensaje. ¡Te ayudamos a encontrarlo!</p>
+      <a class="button primary" id="bottomWhatsApp" href="#" target="_blank" rel="noopener">HABLAR POR WHATSAPP ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span>FARKAS</span><b>GAME</b></a><p>© <span id="year"></span> FARKAS GAME · Tienda gamer</p><a href="https://www.instagram.com/farkasgame.ok/" target="_blank" rel="noopener">@farkasgame.ok</a></footer>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
